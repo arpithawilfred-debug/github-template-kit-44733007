@@ -60,4 +60,14 @@ The application follows these steps:
 Two separate prompt files are used:
 
 - `mood_mapping_prompt.txt` – Maps the user's mood to suitable movie genres.
-- `recommendation_prompt.txt` – Generates recommendations and explains why the user
+- `recommendation_prompt.txt` – Generates recommendations and explains why the user should watch each movie.
+
+## 7. Demo
+
+Watch the project walkthrough in the embedded demo below:
+
+<video src="./movie_rec.mp4" controls="controls" style="max-width:100%;">
+  Your browser does not support the video tag.
+</video>
+
+[Download or open the demo video](./movie_rec.mp4)
