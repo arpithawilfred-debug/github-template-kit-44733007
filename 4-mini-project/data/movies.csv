@@ -1,0 +1,151 @@
+movie_id,title,language,genres,year,rating,plot
+1,The Godfather,English,Crime|Drama,1972,9.2,The aging head of a crime family transfers control to his reluctant son.
+2,The Shawshank Redemption,English,Drama,1994,9.3,Two prisoners form a lasting friendship while holding on to hope.
+3,Forrest Gump,English,Drama|Romance,1994,8.8,A kind-hearted man experiences major moments in American history.
+4,Titanic,English,Romance|Drama,1997,7.9,Two young passengers from different backgrounds fall in love aboard a doomed ship.
+5,Jurassic Park,English,Adventure|Sci-Fi|Thriller,1993,8.2,Visitors encounter living dinosaurs at a revolutionary theme park.
+6,Home Alone,English,Comedy|Family,1990,7.7,A boy accidentally left behind must protect his home from burglars.
+7,The Lion King,English,Animation|Adventure|Drama,1994,8.5,A young lion prince learns to accept his destiny.
+8,Toy Story,English,Animation|Adventure|Comedy,1995,8.3,A cowboy toy feels threatened when a new space toy arrives.
+9,Finding Nemo,English,Animation|Adventure|Comedy,2003,8.2,A clownfish crosses the ocean to find his missing son.
+10,Shrek,English,Animation|Adventure|Comedy,2001,7.9,An ogre sets out to rescue a princess and reclaim his swamp.
+11,"Monsters, Inc.",English,Animation|Adventure|Comedy,2001,8.1,Two monster employees discover that a child is not as dangerous as they thought.
+12,Ratatouille,English,Animation|Comedy|Family,2007,8.1,A rat with a passion for cooking pursues his dream in Paris.
+13,WALL-E,English,Animation|Adventure|Sci-Fi,2008,8.4,A small waste-collecting robot discovers a new purpose among the stars.
+14,Up,English,Animation|Adventure|Comedy,2009,8.3,An elderly widower and a young scout travel to a distant destination.
+15,Coco,English,Animation|Adventure|Family,2017,8.4,A young musician enters the Land of the Dead to learn about his family.
+16,Inside Out,English,Animation|Comedy|Drama,2015,8.1,A girl's emotions try to guide her through a major life change.
+17,Frozen,English,Animation|Adventure|Comedy,2013,7.4,A young woman searches for her sister and a way to end an endless winter.
+18,Zootopia,English,Animation|Adventure|Comedy,2016,8.0,A rookie rabbit police officer teams up with a clever fox.
+19,Moana,English,Animation|Adventure|Comedy,2016,7.6,A young navigator sails across the ocean to save her island.
+20,How to Train Your Dragon,English,Animation|Action|Adventure,2010,8.1,A young Viking befriends a dragon and challenges his village's beliefs.
+21,The Incredibles,English,Animation|Action|Adventure,2004,8.0,A family of superheroes tries to balance ordinary life with secret powers.
+22,Kung Fu Panda,English,Animation|Action|Comedy,2008,7.6,An unlikely panda trains to become a legendary kung fu warrior.
+23,Despicable Me,English,Animation|Comedy|Family,2010,7.6,A supervillain's plans change after three children enter his life.
+24,The Lego Movie,English,Animation|Adventure|Comedy,2014,7.7,An ordinary construction worker is mistaken for a special hero.
+25,Spider-Man: Into the Spider-Verse,English,Animation|Action|Adventure,2018,8.4,A teenager discovers a wider world of Spider-People.
+26,The Nightmare Before Christmas,English,Animation|Family|Fantasy,1993,7.9,The Pumpkin King discovers a holiday world beyond his own.
+27,The Iron Giant,English,Animation|Action|Drama,1999,8.1,A boy befriends a giant robot that has fallen from space.
+28,The Secret Life of Pets,English,Animation|Adventure|Comedy,2016,6.5,Pets go on an unexpected adventure when their daily routine is disrupted.
+29,The Grand Budapest Hotel,English,Comedy|Adventure|Drama,2014,8.1,A hotel concierge and his protégé become involved in a disputed inheritance.
+30,The Devil Wears Prada,English,Comedy|Drama,2006,6.9,A young journalist navigates a demanding job at a fashion magazine.
+31,Legally Blonde,English,Comedy|Romance,2001,6.5,A determined fashion student follows her former partner to law school.
+32,Mean Girls,English,Comedy,2004,7.1,A new student navigates the social rules of an American high school.
+33,The Intern,English,Comedy|Drama,2015,7.1,A retired widower becomes an intern at a fast-growing online company.
+34,Little Women,English,Drama|Romance,2019,7.8,"Four sisters navigate ambition, love and adulthood in nineteenth-century America."
+35,The Parent Trap,English,Comedy|Family|Romance,1998,6.7,Twin sisters who meet at summer camp try to reunite their parents.
+36,Clueless,English,Comedy|Romance,1995,6.9,A wealthy teenager takes an interest in matchmaking at her school.
+37,Notting Hill,English,Comedy|Romance,1999,7.2,A London bookseller falls for a famous American actor.
+38,10 Things I Hate About You,English,Comedy|Romance,1999,7.3,A high-school dating scheme brings two very different students together.
+39,The Holiday,English,Comedy|Romance,2006,7.0,Two women swap homes and find unexpected romance.
+40,Pride & Prejudice,English,Drama|Romance,2005,7.8,Elizabeth Bennet and Mr Darcy confront first impressions and social expectations.
+41,La La Land,English,Drama|Music|Romance,2016,8.0,A musician and an aspiring actor pursue their dreams in Los Angeles.
+42,The Notebook,English,Drama|Romance,2004,7.8,An elderly man recounts a lifelong love story.
+43,About Time,English,Comedy|Drama|Romance,2013,7.8,A young man uses a family gift to revisit moments in his life.
+44,The Fault in Our Stars,English,Drama|Romance,2014,7.7,Two teenagers with cancer form a meaningful relationship.
+45,The Pursuit of Happyness,English,Biography|Drama,2006,8.0,A father works toward a better future for himself and his young son.
+46,The Green Mile,English,Crime|Drama|Fantasy,1999,8.6,A prison guard encounters an inmate with an extraordinary gift.
+47,Dead Poets Society,English,Comedy|Drama,1989,8.1,An unconventional teacher inspires students to think for themselves.
+48,Good Will Hunting,English,Drama|Romance,1997,8.3,A gifted young janitor receives guidance from a therapist.
+49,The Truman Show,English,Comedy|Drama|Sci-Fi,1998,8.2,A man begins to suspect that his seemingly ordinary life is staged.
+50,Eternal Sunshine of the Spotless Mind,English,Drama|Romance|Sci-Fi,2004,8.3,A couple undergoes a procedure to erase memories of their relationship.
+51,The Curious Case of Benjamin Button,English,Drama|Fantasy|Romance,2008,7.8,A man experiences life while aging in reverse.
+52,Interstellar,English,Adventure|Drama|Sci-Fi,2014,8.7,Explorers travel beyond Earth in search of a future for humanity.
+53,Inception,English,Action|Adventure|Sci-Fi,2010,8.8,A specialist enters dreams to plant an idea in a target's mind.
+54,The Martian,English,Adventure|Drama|Sci-Fi,2015,8.0,An astronaut stranded on Mars works to survive until rescue.
+55,Arrival,English,Drama|Mystery|Sci-Fi,2016,7.9,A linguist tries to communicate with visitors from another world.
+56,Blade Runner 2049,English,Action|Drama|Sci-Fi,2017,8.0,A replicant discovers a secret that could change society.
+57,The Matrix,English,Action|Sci-Fi,1999,8.7,A computer programmer discovers that reality is not what it seems.
+58,Back to the Future,English,Adventure|Comedy|Sci-Fi,1985,8.5,A teenager travels into the past in a time machine.
+59,E.T. the Extra-Terrestrial,English,Adventure|Family|Sci-Fi,1982,7.9,A boy helps a stranded alien find a way home.
+60,Avatar,English,Action|Adventure|Sci-Fi,2009,7.9,A former Marine becomes involved in the struggle of an alien world.
+61,The Hunger Games,English,Action|Adventure|Sci-Fi,2012,7.2,A teenager volunteers for a televised fight for survival.
+62,The Lord of the Rings: The Fellowship of the Ring,English,Adventure|Drama|Fantasy,2001,8.9,A hobbit begins a dangerous journey to destroy a powerful ring.
+63,The Lord of the Rings: The Two Towers,English,Adventure|Drama|Fantasy,2002,8.8,The fellowship faces new dangers as their paths divide.
+64,The Lord of the Rings: The Return of the King,English,Adventure|Drama|Fantasy,2003,9.0,The final battle for Middle-earth approaches as the ring journey nears its end.
+65,Harry Potter and the Philosopher's Stone,English,Adventure|Family|Fantasy,2001,7.6,A young wizard discovers his identity and begins school at Hogwarts.
+66,Harry Potter and the Prisoner of Azkaban,English,Adventure|Family|Fantasy,2004,7.9,Harry learns more about his past during his third year at Hogwarts.
+67,Harry Potter and the Goblet of Fire,English,Adventure|Family|Fantasy,2005,7.7,Harry is unexpectedly entered into a dangerous magical tournament.
+68,Pirates of the Caribbean: The Curse of the Black Pearl,English,Action|Adventure|Fantasy,2003,8.1,A blacksmith joins an eccentric pirate to rescue a kidnapped woman.
+69,The Princess Bride,English,Adventure|Comedy|Fantasy,1987,8.0,A farmhand sets out to rescue his true love from a royal wedding.
+70,The Wizard of Oz,English,Adventure|Family|Fantasy,1939,8.1,A girl travels through a magical land while seeking a way home.
+71,The Sound of Music,English,Biography|Drama|Family,1965,8.1,A governess brings music and warmth to a widowed naval officer's family.
+72,Mary Poppins,English,Comedy|Family|Fantasy,1964,7.8,A magical nanny brings change to a London household.
+73,Jaws,English,Adventure|Thriller,1975,8.1,A police chief and two companions hunt a dangerous shark.
+74,Alien,English,Horror|Sci-Fi,1979,8.5,A spaceship crew encounters a deadly life-form.
+75,The Shining,English,Drama|Horror,1980,8.4,A family wintering at an isolated hotel faces a terrifying presence.
+76,The Thing,English,Horror|Mystery|Sci-Fi,1982,8.2,Researchers in Antarctica confront a creature that can imitate life.
+77,The Sixth Sense,English,Drama|Mystery|Thriller,1999,8.2,A child psychologist works with a boy who claims to see the dead.
+78,Get Out,English,Horror|Mystery|Thriller,2017,7.8,A visit to a partner's family home becomes increasingly disturbing.
+79,A Quiet Place,English,Drama|Horror|Sci-Fi,2018,7.5,A family tries to survive in a world where sound attracts deadly creatures.
+80,Knives Out,English,Comedy|Crime|Mystery,2019,7.9,A detective investigates the death of a wealthy crime novelist.
+81,The Prestige,English,Drama|Mystery|Sci-Fi,2006,8.5,Two rival magicians become consumed by competition and secrets.
+82,Se7en,English,Crime|Drama|Mystery,1995,8.6,Two detectives investigate a series of crimes inspired by the seven deadly sins.
+83,The Silence of the Lambs,English,Crime|Drama|Thriller,1991,8.6,An FBI trainee seeks help from an imprisoned serial killer.
+84,The Dark Knight,English,Action|Crime|Drama,2008,9.0,Batman faces a criminal mastermind who throws Gotham into chaos.
+85,Gladiator,English,Action|Adventure|Drama,2000,8.5,A betrayed Roman general seeks justice in the arena.
+86,Mad Max: Fury Road,English,Action|Adventure|Sci-Fi,2015,8.1,A driver joins a rebellion across a dangerous desert wasteland.
+87,Top Gun: Maverick,English,Action|Drama,2022,8.2,A veteran pilot trains a new group of elite aviators.
+88,Mission: Impossible - Fallout,English,Action|Adventure|Thriller,2018,7.7,An agent races to stop a dangerous international plot.
+89,The Avengers,English,Action|Adventure|Sci-Fi,2012,8.0,A team of heroes joins forces to defend Earth.
+90,Black Panther,English,Action|Adventure|Sci-Fi,2018,7.3,A new king must protect his nation and its future.
+91,Iron Man,English,Action|Adventure|Sci-Fi,2008,7.9,An inventor builds a powerful suit after being captured.
+92,Guardians of the Galaxy,English,Action|Adventure|Comedy,2014,8.0,A group of unlikely companions team up to protect a powerful object.
+93,Wonder Woman,English,Action|Adventure|Fantasy,2017,7.3,An Amazon warrior leaves her island to help end a world conflict.
+94,The Batman,English,Action|Crime|Drama,2022,7.8,A young vigilante investigates corruption in Gotham City.
+95,Spider-Man: No Way Home,English,Action|Adventure|Fantasy,2021,8.2,A young hero faces consequences after his identity becomes public.
+96,The Social Network,English,Biography|Drama,2010,7.8,A university student creates a social networking platform amid disputes.
+97,The Imitation Game,English,Biography|Drama|Thriller,2014,8.0,A mathematician leads an effort to decode wartime communications.
+98,Hidden Figures,English,Biography|Drama|History,2016,7.8,Three mathematicians make vital contributions to the space programme.
+99,The King's Speech,English,Biography|Drama|History,2010,8.0,A king works with a speech therapist to overcome a stammer.
+100,The Breakfast Club,English,Comedy|Drama,1985,7.8,Five students from different social groups spend a Saturday in detention.
+101,Groundhog Day,English,Comedy|Fantasy|Romance,1993,8.0,A weather presenter relives the same day repeatedly.
+102,Paddington 2,English,Adventure|Comedy|Family,2017,7.8,A polite bear tries to clear his name after a book is stolen.
+103,Wonka,English,Adventure|Comedy|Family,2023,7.0,A young chocolatier sets out to share his creations with the world.
+104,The Wild Robot,English,Animation|Adventure|Family,2024,8.2,A robot learns to care for animals after being stranded on an island.
+105,Elemental,English,Animation|Adventure|Comedy,2023,7.0,Two residents of a city built around the elements form an unexpected bond.
+106,3 Idiots,Hindi,Comedy|Drama,2009,8.4,Three engineering students navigate college life and friendship.
+107,Dangal,Hindi,Biography|Drama|Sports,2016,8.3,A former wrestler trains his daughters to compete in wrestling.
+108,Zindagi Na Milegi Dobara,Hindi,Adventure|Comedy|Drama,2011,8.2,Three friends take a road trip across Spain.
+109,Taare Zameen Par,Hindi,Drama|Family,2007,8.3,An art teacher helps a child with learning difficulties find confidence.
+110,Jab We Met,Hindi,Comedy|Romance,2007,7.9,A lively young woman changes the life of a heartbroken businessman.
+111,Queen,Hindi,Adventure|Comedy|Drama,2013,8.1,A young woman travels alone after her wedding is called off.
+112,Drishyam,Hindi,Crime|Drama|Thriller,2015,8.2,A father uses careful planning to protect his family.
+113,Andhadhun,Hindi,Comedy|Crime|Thriller,2018,8.2,A pianist becomes entangled in a murder investigation.
+114,Chhichhore,Hindi,Comedy|Drama,2019,8.3,Old college friends reunite and reflect on their student years.
+115,Dil Chahta Hai,Hindi,Comedy|Drama|Romance,2001,8.1,Three friends navigate changing relationships and adulthood.
+116,Lagaan,Hindi,Drama|Musical|Sport,2001,8.1,Villagers challenge colonial rulers to a high-stakes cricket match.
+117,Swades,Hindi,Drama,2004,8.2,An engineer returns to India and reconnects with his roots.
+118,Rang De Basanti,Hindi,Comedy|Drama,2006,8.1,A group of friends is changed by a documentary about freedom fighters.
+119,Barfi!,Hindi,Comedy|Drama|Romance,2012,8.1,A cheerful young man forms meaningful relationships despite challenges.
+120,Bajrangi Bhaijaan,Hindi,Action|Adventure|Drama,2015,8.1,A kind man helps a lost child reunite with her family.
+121,PK,Hindi,Comedy|Drama|Sci-Fi,2014,8.1,An unusual visitor asks questions about human beliefs and customs.
+122,Gully Boy,Hindi,Drama|Music|Romance,2019,7.9,A young man from Mumbai pursues a career in rap music.
+123,Article 15,Hindi,Crime|Drama|Mystery,2019,8.1,A police officer investigates a case that exposes social injustice.
+124,Kahaani,Hindi,Mystery|Thriller,2012,8.1,A pregnant woman searches for her missing husband in Kolkata.
+125,Special 26,Hindi,Crime|Drama|Thriller,2013,8.0,A group carries out elaborate operations by posing as officials.
+126,Uri: The Surgical Strike,Hindi,Action|Drama|War,2019,8.2,A military officer leads a mission following an attack on soldiers.
+127,English Vinglish,Hindi,Comedy|Drama,2012,7.8,A homemaker gains confidence while attending an English class.
+128,Wake Up Sid,Hindi,Comedy|Drama|Romance,2009,7.6,A carefree young man begins to take responsibility for his life.
+129,Kapoor & Sons,Hindi,Comedy|Drama|Romance,2016,7.7,Two brothers return home and face complicated family relationships.
+130,Piku,Hindi,Comedy|Drama,2015,7.6,A daughter and her ageing father take an eventful road trip.
+131,OMG: Oh My God!,Hindi,Comedy|Drama,2012,8.1,A shopkeeper challenges religious institutions after a personal loss.
+132,Stree,Hindi,Comedy|Horror,2018,7.5,Residents of a town confront a mysterious presence.
+133,Hera Pheri,Hindi,Comedy|Crime,2000,8.2,Three men become involved in a chaotic plan to make money.
+134,Munna Bhai M.B.B.S.,Hindi,Comedy|Drama,2003,8.1,A local strongman enters medical college to fulfil his parents' wish.
+135,Dil Se..,Hindi,Drama|Musical|Romance,1998,7.5,A radio journalist becomes involved in a complicated relationship during a journey across India.
+136,96,Tamil,Drama|Romance,2018,8.5,Two former classmates reconnect at a school reunion.
+137,Soorarai Pottru,Tamil,Drama,2020,8.7,An ambitious man works to make air travel affordable.
+138,Vikram,Tamil,Action|Crime|Thriller,2022,8.3,A covert investigation uncovers a dangerous criminal network.
+139,Kaithi,Tamil,Action|Thriller,2019,8.4,An ex-convict helps police during a dangerous night.
+140,Ratsasan,Tamil,Crime|Mystery|Thriller,2018,8.3,A police officer investigates a series of mysterious crimes.
+141,Anbe Sivam,Tamil,Comedy|Drama,2003,8.6,Two very different men form an unexpected friendship.
+142,Thiruchitrambalam,Tamil,Comedy|Drama|Romance,2022,7.9,A young man finds comfort in friendship and family.
+143,Meiyazhagan,Tamil,Drama,2024,8.3,A man revisits his hometown and reconnects with someone from his past.
+144,Maharaja,Tamil,Action|Drama|Thriller,2024,8.4,A barber seeks answers after a mysterious incident.
+145,Ponniyin Selvan: I,Tamil,Action|Drama|History,2022,7.6,A prince navigates political intrigue in a historic kingdom.
+146,Jigarthanda DoubleX,Tamil,Action|Drama|Western,2023,7.8,A filmmaker and a gangster form an unusual creative partnership.
+147,Vaaranam Aayiram,Tamil,Drama|Musical|Romance,2008,8.2,A father remembers the life and experiences of his son.
+148,Minsara Kanavu,Tamil,Comedy|Drama|Musical,1997,7.1,A young woman considers her future while two men fall for her.
+149,Soodhu Kavvum,Tamil,Comedy|Crime,2013,8.3,A group of amateur kidnappers gets caught in an increasingly strange plan.
+150,Kaaka Muttai,Tamil,Comedy|Drama,2014,8.0,Two brothers dream of tasting pizza for the first time.
