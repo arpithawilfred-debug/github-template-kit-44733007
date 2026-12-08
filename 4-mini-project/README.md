@@ -66,8 +66,7 @@ Two separate prompt files are used:
 
 Watch the project walkthrough in the embedded demo below:
 
-<video src="./movie_rec.mp4" controls="controls" style="max-width:100%;">
-  Your browser does not support the video tag.
-</video>
 
-[Download or open the demo video](./movie_rec.mp4)
+
+https://github.com/user-attachments/assets/cda4f063-d975-4f18-9f5b-34340487067f
+
